@@ -1,0 +1,58 @@
+# Binaries for programs and plugins
+/bin/
+/build/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*_test
+
+# Output of `go build` and test binaries
+*.out
+coverage.out
+*.coverprofile
+
+# Dependency directories (optional: remove if you vendor intentionally)
+vendor/
+vendor/**
+
+# Go package/object files
+*.a
+*.o
+pkg/
+GOPATH/bin/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.iml
+*.swp
+*~
+# Editors backup
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment, secrets, logs, temp
+.env
+.env.*
+secrets/
+.secret/
+*.log
+logs/
+tmp/
+temp/
+
+# Generated files
+gen/
+generated/
+
+# Docker overrides (optional)
+docker-compose.override.yml
+
+app.db
